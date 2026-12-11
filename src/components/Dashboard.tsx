@@ -43,7 +43,7 @@ export function Dashboard() {
       <div className="sidebar-bottom">
         <button className={`nav-item ${page==="settings"?"active":""}`} onClick={()=>setPage("settings")}><Settings size={18}/><span>{t.settings}</span></button>
         <button className="nav-item" onClick={()=>action("Help & support")}><CircleHelp size={18}/><span>Help & support</span></button>
-        <div className="plan-card"><div className="plan-top"><span className="plan-pill">FREE TRIAL</span><span>14 days left</span></div><b>Enjoy all features</b><p>Upgrade when you're ready. No charge during trial.</p><button onClick={()=>setAuth(true)}>View plan <ArrowUpRight size={14}/></button></div>
+        <div className="plan-card"><div className="plan-top"><span className="plan-pill">FREE TRIAL</span><span>14 days left</span></div><b>Enjoy all features</b><p>Upgrade when you&apos;re ready. No charge during trial.</p><button onClick={()=>setAuth(true)}>View plan <ArrowUpRight size={14}/></button></div>
         <div className="profile-row"><div className="profile-avatar">JL</div><div><b>Jamie Lee</b><small>Owner account</small></div><Ellipsis size={18}/></div>
       </div>
     </aside>
